@@ -1,6 +1,22 @@
 {
   "channel": [
     {
+      "id": "0K0LWB_va9A",
+      "url": "https://www.youtube.com/watch?v=0K0LWB_va9A",
+      "thumb": "https://i.ytimg.com/vi/0K0LWB_va9A/hqdefault.jpg",
+      "when": "Nov 28",
+      "kind": "pack",
+      "view": {
+        "kicker": "Packs",
+        "heading": "Genesis Unlimited",
+        "subhead": "#98",
+        "detail": "Opening on camera.",
+        "line": "#98",
+        "specValue": "#98",
+        "specDetail": "Genesis Unlimited opening"
+      }
+    },
+    {
       "id": "k_RQ1qq_ZhI",
       "url": "https://www.youtube.com/watch?v=k_RQ1qq_ZhI",
       "thumb": "https://i.ytimg.com/vi/k_RQ1qq_ZhI/hqdefault.jpg",
@@ -222,22 +238,6 @@
         "line": "#89",
         "specValue": "#89",
         "specDetail": "Genesis Unlimited opening"
-      }
-    },
-    {
-      "id": "hL1J5H2z6KM",
-      "url": "https://www.youtube.com/watch?v=hL1J5H2z6KM",
-      "thumb": "https://i.ytimg.com/vi/hL1J5H2z6KM/hqdefault.jpg",
-      "when": "Nov 18",
-      "kind": "showdown",
-      "view": {
-        "kicker": "Match",
-        "heading": "Cyber Showdown",
-        "subhead": "Ep.7",
-        "detail": "Headbanger vs Aethernet · Valentyne from ACU-FM",
-        "line": "Ep.7 · Headbanger vs Aethernet",
-        "specValue": "Ep. 07",
-        "specDetail": "Headbanger vs Aethernet · Valentyne from ACU-FM"
       }
     }
   ],
@@ -701,6 +701,22 @@
   ],
   "pack": [
     {
+      "id": "0K0LWB_va9A",
+      "url": "https://www.youtube.com/watch?v=0K0LWB_va9A",
+      "thumb": "https://i.ytimg.com/vi/0K0LWB_va9A/hqdefault.jpg",
+      "when": "Nov 28",
+      "kind": "pack",
+      "view": {
+        "kicker": "Packs",
+        "heading": "Genesis Unlimited",
+        "subhead": "#98",
+        "detail": "Opening on camera.",
+        "line": "#98",
+        "specValue": "#98",
+        "specDetail": "Genesis Unlimited opening"
+      }
+    },
+    {
       "id": "k_RQ1qq_ZhI",
       "url": "https://www.youtube.com/watch?v=k_RQ1qq_ZhI",
       "thumb": "https://i.ytimg.com/vi/k_RQ1qq_ZhI/hqdefault.jpg",
@@ -921,22 +937,6 @@
         "detail": "Opening on camera.",
         "line": "#84",
         "specValue": "#84",
-        "specDetail": "Genesis Unlimited opening"
-      }
-    },
-    {
-      "id": "RdHiGosvMEY",
-      "url": "https://www.youtube.com/watch?v=RdHiGosvMEY",
-      "thumb": "https://i.ytimg.com/vi/RdHiGosvMEY/hqdefault.jpg",
-      "when": "Nov 13",
-      "kind": "pack",
-      "view": {
-        "kicker": "Packs",
-        "heading": "Genesis Unlimited",
-        "subhead": "#83",
-        "detail": "Opening on camera.",
-        "line": "#83",
-        "specValue": "#83",
         "specDetail": "Genesis Unlimited opening"
       }
     }
