@@ -1,6 +1,22 @@
 {
   "channel": [
     {
+      "id": "Cgliq-ACa9s",
+      "url": "https://www.youtube.com/watch?v=Cgliq-ACa9s",
+      "thumb": "https://i.ytimg.com/vi/Cgliq-ACa9s/hqdefault.jpg",
+      "when": "Nov 29",
+      "kind": "pack",
+      "view": {
+        "kicker": "Packs",
+        "heading": "Genesis Unlimited",
+        "subhead": "#99",
+        "detail": "Opening on camera.",
+        "line": "#99",
+        "specValue": "#99",
+        "specDetail": "Genesis Unlimited opening"
+      }
+    },
+    {
       "id": "0K0LWB_va9A",
       "url": "https://www.youtube.com/watch?v=0K0LWB_va9A",
       "thumb": "https://i.ytimg.com/vi/0K0LWB_va9A/hqdefault.jpg",
@@ -222,22 +238,6 @@
         "line": "Omnis “Good Stuff”",
         "specValue": "Omnis “Good Stuff”",
         "specDetail": "Newest deck tech"
-      }
-    },
-    {
-      "id": "ceR61yoDLvg",
-      "url": "https://www.youtube.com/watch?v=ceR61yoDLvg",
-      "thumb": "https://i.ytimg.com/vi/ceR61yoDLvg/hqdefault.jpg",
-      "when": "Nov 19",
-      "kind": "pack",
-      "view": {
-        "kicker": "Packs",
-        "heading": "Genesis Unlimited",
-        "subhead": "#89",
-        "detail": "Opening on camera.",
-        "line": "#89",
-        "specValue": "#89",
-        "specDetail": "Genesis Unlimited opening"
       }
     }
   ],
@@ -701,6 +701,22 @@
   ],
   "pack": [
     {
+      "id": "Cgliq-ACa9s",
+      "url": "https://www.youtube.com/watch?v=Cgliq-ACa9s",
+      "thumb": "https://i.ytimg.com/vi/Cgliq-ACa9s/hqdefault.jpg",
+      "when": "Nov 29",
+      "kind": "pack",
+      "view": {
+        "kicker": "Packs",
+        "heading": "Genesis Unlimited",
+        "subhead": "#99",
+        "detail": "Opening on camera.",
+        "line": "#99",
+        "specValue": "#99",
+        "specDetail": "Genesis Unlimited opening"
+      }
+    },
+    {
       "id": "0K0LWB_va9A",
       "url": "https://www.youtube.com/watch?v=0K0LWB_va9A",
       "thumb": "https://i.ytimg.com/vi/0K0LWB_va9A/hqdefault.jpg",
@@ -921,22 +937,6 @@
         "detail": "Opening on camera.",
         "line": "#85",
         "specValue": "#85",
-        "specDetail": "Genesis Unlimited opening"
-      }
-    },
-    {
-      "id": "iNZAaKWiO-Q",
-      "url": "https://www.youtube.com/watch?v=iNZAaKWiO-Q",
-      "thumb": "https://i.ytimg.com/vi/iNZAaKWiO-Q/hqdefault.jpg",
-      "when": "Nov 14",
-      "kind": "pack",
-      "view": {
-        "kicker": "Packs",
-        "heading": "Genesis Unlimited",
-        "subhead": "#84",
-        "detail": "Opening on camera.",
-        "line": "#84",
-        "specValue": "#84",
         "specDetail": "Genesis Unlimited opening"
       }
     }
