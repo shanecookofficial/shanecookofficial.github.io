@@ -1,6 +1,22 @@
 {
   "channel": [
     {
+      "id": "Si5HbFcAw-w",
+      "url": "https://www.youtube.com/watch?v=Si5HbFcAw-w",
+      "thumb": "https://i.ytimg.com/vi/Si5HbFcAw-w/hqdefault.jpg",
+      "when": "Dec 4",
+      "kind": "pack",
+      "view": {
+        "kicker": "Packs",
+        "heading": "Genesis Unlimited",
+        "subhead": "#104",
+        "detail": "Opening on camera.",
+        "line": "#104",
+        "specValue": "#104",
+        "specDetail": "Genesis Unlimited opening"
+      }
+    },
+    {
       "id": "fYEA-2VluXw",
       "url": "https://www.youtube.com/watch?v=fYEA-2VluXw",
       "thumb": "https://i.ytimg.com/vi/fYEA-2VluXw/hqdefault.jpg",
@@ -221,22 +237,6 @@
         "detail": "Opening on camera.",
         "line": "#93",
         "specValue": "#93",
-        "specDetail": "Genesis Unlimited opening"
-      }
-    },
-    {
-      "id": "QpixPMepxjI",
-      "url": "https://www.youtube.com/watch?v=QpixPMepxjI",
-      "thumb": "https://i.ytimg.com/vi/QpixPMepxjI/hqdefault.jpg",
-      "when": "Nov 22",
-      "kind": "pack",
-      "view": {
-        "kicker": "Packs",
-        "heading": "Genesis Unlimited",
-        "subhead": "#92",
-        "detail": "Opening on camera.",
-        "line": "#92",
-        "specValue": "#92",
         "specDetail": "Genesis Unlimited opening"
       }
     }
